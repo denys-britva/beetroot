@@ -3,7 +3,7 @@
 
 void app_main(void) {
     while(1) {
-        printf("Hello, Beetroot!! \n");
+        printf("Hello, Beetroot!!!!! \n");
         sleep(1);
     }
 }
